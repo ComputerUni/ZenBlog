@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "cC1hH1ZRIlk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Presentation\\ZenBlog.API\\ZenBlog.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.23\\microsoft.aspnetcore.openapi.9.0.23.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.openapi\\1.6.31\\microsoft.openapi.1.6.31.nupkg.sha512"
+  ],
+  "logs": []
+}

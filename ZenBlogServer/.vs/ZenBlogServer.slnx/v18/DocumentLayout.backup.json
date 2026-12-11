@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\social.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\social.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\message.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\blog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA05E3A-7628-4DFF-8E63-6B0D377D73BE}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 629,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Social.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Social.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\Social.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Social.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\Social.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:23:02.257Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Message.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Message.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\Message.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Message.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\Message.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:21:44.795Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContactInfo.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:17:42.621Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Blog.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Blog.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\Blog.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Blog.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\Blog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:13:52.333Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:12:11.696Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-11T19:10:12.199Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 629,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
