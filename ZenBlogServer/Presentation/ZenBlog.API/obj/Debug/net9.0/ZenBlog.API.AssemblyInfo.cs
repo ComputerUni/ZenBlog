@@ -11,10 +11,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("31aa0766-19db-43a4-9680-07ddf171b8b0")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZenBlog.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+2555302e9f1699fb45189bd3f002710213c1c99b")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZenBlog.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZenBlog.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

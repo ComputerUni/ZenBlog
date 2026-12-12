@@ -1,0 +1,13 @@
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\bin\Debug\net9.0\ZenBlog.Infrastructure.deps.json
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\bin\Debug\net9.0\ZenBlog.Infrastructure.dll
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\bin\Debug\net9.0\ZenBlog.Infrastructure.pdb
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.AssemblyInfo.cs
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.sourcelink.json
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.dll
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\refint\ZenBlog.Infrastructure.dll
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog.Infrastructure.pdb
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ref\ZenBlog.Infrastructure.dll
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Infrastructure\ZenBlog.Infrastructure\obj\Debug\net9.0\ZenBlog..5538F7B5.Up2Date
