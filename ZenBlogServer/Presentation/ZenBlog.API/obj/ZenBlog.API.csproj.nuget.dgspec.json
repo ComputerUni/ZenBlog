@@ -311,6 +311,10 @@
               "suppressParent": "All",
               "target": "Package",
               "version": "[9.0.23, )"
+            },
+            "Scalar.AspNetCore": {
+              "target": "Package",
+              "version": "[2.21.0, )"
             }
           },
           "imports": [

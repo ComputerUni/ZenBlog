@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "thtdNRugYZE=",
+  "dgSpecHash": "ZilveSfIviU=",
   "success": true,
   "projectFilePath": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Presentation\\ZenBlog.API\\ZenBlog.API.csproj",
   "expectedPackageFiles": [
@@ -53,6 +53,7 @@
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.sqlserver.server\\1.0.0\\microsoft.sqlserver.server.1.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\microsoft.win32.systemevents\\6.0.0\\microsoft.win32.systemevents.6.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\mono.texttemplating\\3.0.0\\mono.texttemplating.3.0.0.nupkg.sha512",
+    "C:\\Users\\BURHAN\\.nuget\\packages\\scalar.aspnetcore\\2.21.0\\scalar.aspnetcore.2.21.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.clientmodel\\1.0.0\\system.clientmodel.1.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.codedom\\6.0.0\\system.codedom.6.0.0.nupkg.sha512",
     "C:\\Users\\BURHAN\\.nuget\\packages\\system.collections.immutable\\7.0.0\\system.collections.immutable.7.0.0.nupkg.sha512",

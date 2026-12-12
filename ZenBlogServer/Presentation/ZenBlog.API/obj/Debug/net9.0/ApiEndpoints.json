@@ -1,0 +1,21 @@
+[
+  {
+    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_0",
+    "RelativePath": "api/categories/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categories"
+    ]
+  }
+]

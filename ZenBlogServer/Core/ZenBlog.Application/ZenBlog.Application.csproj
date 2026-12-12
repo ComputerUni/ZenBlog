@@ -11,15 +11,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Features\Categories\Handlers\" />
-    <Folder Include="Features\Categories\Commands\" />
-    <Folder Include="Features\Categories\Mappings\" />
-    <Folder Include="Features\Categories\Validators\" />
-    <Folder Include="Features\Categories\Queries\" />
-    <Folder Include="Features\Categories\Results\" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="AutoMapper" Version="17.0.0" />
     <PackageReference Include="FluentValidation" Version="12.2.0" />
     <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
