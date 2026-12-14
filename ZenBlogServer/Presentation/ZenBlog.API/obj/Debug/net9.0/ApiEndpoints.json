@@ -17,5 +17,55 @@
     "Tags": [
       "Categories"
     ]
+  },
+  {
+    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_1",
+    "RelativePath": "api/categories/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.Categories.Commands.CreateCategoryCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categories"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_2",
+    "RelativePath": "api/categories/{id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Categories"
+    ]
   }
 ]
