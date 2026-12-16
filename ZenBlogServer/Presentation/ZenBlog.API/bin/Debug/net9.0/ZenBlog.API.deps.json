@@ -63,6 +63,15 @@
           }
         }
       },
+      "Castle.Core/5.2.1": {
+        "runtime": {
+          "lib/net6.0/Castle.Core.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.2.1.0",
+            "localPath": "Castle.Core.dll"
+          }
+        }
+      },
       "FluentValidation/12.2.0": {
         "runtime": {
           "lib/net8.0/FluentValidation.dll": {
@@ -116,6 +125,40 @@
             "assemblyVersion": "2.0.1.0",
             "fileVersion": "2.0.1.0",
             "localPath": "MediatR.Contracts.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.Internal/9.0.23": {
+        "runtime": {
+          "lib/net9.0/Microsoft.AspNetCore.Cryptography.Internal.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.2326.52313",
+            "localPath": "Microsoft.AspNetCore.Cryptography.Internal.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Cryptography.KeyDerivation/9.0.23": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.Internal": "9.0.23"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.AspNetCore.Cryptography.KeyDerivation.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.2326.52313",
+            "localPath": "Microsoft.AspNetCore.Cryptography.KeyDerivation.dll"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Identity.EntityFrameworkCore/9.0.23": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.23",
+          "Microsoft.Extensions.Identity.Stores": "9.0.23"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll": {
+            "assemblyVersion": "9.0.23.0",
+            "fileVersion": "9.0.2326.52313",
+            "localPath": "Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll"
           }
         }
       },
@@ -608,6 +651,21 @@
           }
         }
       },
+      "Microsoft.EntityFrameworkCore.Proxies/9.0.23": {
+        "dependencies": {
+          "Castle.Core": "5.2.1",
+          "Microsoft.EntityFrameworkCore": "9.0.23",
+          "Microsoft.Extensions.Caching.Memory": "9.0.23",
+          "Microsoft.Extensions.Logging": "9.0.23"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.Proxies.dll": {
+            "assemblyVersion": "9.0.23.0",
+            "fileVersion": "9.0.2326.52215",
+            "localPath": "Microsoft.EntityFrameworkCore.Proxies.dll"
+          }
+        }
+      },
       "Microsoft.EntityFrameworkCore.Relational/9.0.23": {
         "dependencies": {
           "Microsoft.EntityFrameworkCore": "9.0.23",
@@ -706,6 +764,34 @@
             "assemblyVersion": "9.0.0.23",
             "fileVersion": "9.0.2326.52216",
             "localPath": "Microsoft.Extensions.DependencyModel.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Identity.Core/9.0.23": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Cryptography.KeyDerivation": "9.0.23",
+          "Microsoft.Extensions.Logging": "9.0.23",
+          "Microsoft.Extensions.Options": "10.0.0"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.Extensions.Identity.Core.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.2326.52313",
+            "localPath": "Microsoft.Extensions.Identity.Core.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Identity.Stores/9.0.23": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.23",
+          "Microsoft.Extensions.Identity.Core": "9.0.23",
+          "Microsoft.Extensions.Logging": "9.0.23"
+        },
+        "runtime": {
+          "lib/net9.0/Microsoft.Extensions.Identity.Stores.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.2326.52313",
+            "localPath": "Microsoft.Extensions.Identity.Stores.dll"
           }
         }
       },
@@ -1159,6 +1245,9 @@
         }
       },
       "ZenBlog.Domain/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Identity.Stores": "9.0.23"
+        },
         "runtime": {
           "ZenBlog.Domain.dll": {
             "assemblyVersion": "1.0.0.0",
@@ -1168,6 +1257,8 @@
       },
       "ZenBlog.Persistence/1.0.0": {
         "dependencies": {
+          "Microsoft.AspNetCore.Identity.EntityFrameworkCore": "9.0.23",
+          "Microsoft.EntityFrameworkCore.Proxies": "9.0.23",
           "Microsoft.EntityFrameworkCore.SqlServer": "9.0.23",
           "ZenBlog.Application": "1.0.0"
         },
@@ -1207,6 +1298,13 @@
       "path": "azure.identity/1.12.1",
       "hashPath": "azure.identity.1.12.1.nupkg.sha512"
     },
+    "Castle.Core/5.2.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wHARzQA695jwwKreOzNsq54KiGqKP38tv8hi8e2FXDEC/sA6BtrX90tVPDkOfVu13PbEzr00TCV8coikl+D1Iw==",
+      "path": "castle.core/5.2.1",
+      "hashPath": "castle.core.5.2.1.nupkg.sha512"
+    },
     "FluentValidation/12.2.0": {
       "type": "package",
       "serviceable": true,
@@ -1241,6 +1339,27 @@
       "sha512": "sha512-FYv95bNT4UwcNA+G/J1oX5OpRiSUxteXaUt2BJbRSdRNiIUNbggJF69wy6mnk2wYToaanpdXZdCwVylt96MpwQ==",
       "path": "mediatr.contracts/2.0.1",
       "hashPath": "mediatr.contracts.2.0.1.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Cryptography.Internal/9.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-va2o0PjJm44cWI2nckmwMdmu3zZ07hS1VrQdrKRHWBwG6Ooah1rqlaKthnwfQuqZ9mCHBIANvx3KSIDmvidERA==",
+      "path": "microsoft.aspnetcore.cryptography.internal/9.0.23",
+      "hashPath": "microsoft.aspnetcore.cryptography.internal.9.0.23.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Cryptography.KeyDerivation/9.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-guPDfD9xPo5pSVc0XwA0daCkw/wjZGYzNl1el1iXuQBKc28Fpe/kyZkaaoEXMQDWbW63YYt2FjKsl0Ga7unTog==",
+      "path": "microsoft.aspnetcore.cryptography.keyderivation/9.0.23",
+      "hashPath": "microsoft.aspnetcore.cryptography.keyderivation.9.0.23.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Identity.EntityFrameworkCore/9.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hs4JJaoAtQpbEcgHQ/wli/ApWmSYnC9lKR63FLumQMhs4VKvNEiotoTypYEXp88TEL8hSWJ1kTBvUhkpiNV4hQ==",
+      "path": "microsoft.aspnetcore.identity.entityframeworkcore/9.0.23",
+      "hashPath": "microsoft.aspnetcore.identity.entityframeworkcore.9.0.23.nupkg.sha512"
     },
     "Microsoft.AspNetCore.OpenApi/9.0.23": {
       "type": "package",
@@ -1340,6 +1459,13 @@
       "path": "microsoft.entityframeworkcore.design/9.0.23",
       "hashPath": "microsoft.entityframeworkcore.design.9.0.23.nupkg.sha512"
     },
+    "Microsoft.EntityFrameworkCore.Proxies/9.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Uvva8+jed5SA24gr4aMikNUy7x9V1Vw8Kx5e97IwcLmTJFr1mGXsY2qbnUL0BB1bCwHGIl7Jzo4PwXgylYESxA==",
+      "path": "microsoft.entityframeworkcore.proxies/9.0.23",
+      "hashPath": "microsoft.entityframeworkcore.proxies.9.0.23.nupkg.sha512"
+    },
     "Microsoft.EntityFrameworkCore.Relational/9.0.23": {
       "type": "package",
       "serviceable": true,
@@ -1395,6 +1521,20 @@
       "sha512": "sha512-sIXQRILdPfpNPQr26ZNTR1fuNvmfOKhGU5UzNMpUhbwyAS9qgKXa/QRhCqAx3gSpuXXTTA/1wVr3pHkthYQmEw==",
       "path": "microsoft.extensions.dependencymodel/9.0.23",
       "hashPath": "microsoft.extensions.dependencymodel.9.0.23.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Core/9.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BPylGxN5PYGR46gR1kC/BTukNh2nHxrK2WFkCQO3AtcaaMaCkOvwAO1crY054/t/nyPx6r7KD4VJbmuWxT661A==",
+      "path": "microsoft.extensions.identity.core/9.0.23",
+      "hashPath": "microsoft.extensions.identity.core.9.0.23.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Identity.Stores/9.0.23": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XbWnMJGh4HVDl+ikn8fT00jP69ijUz5ap4YcuCyUFyyATR8kgtxiclFTS299+vckFkmb6qbZz3sYaV/5aHYmGA==",
+      "path": "microsoft.extensions.identity.stores/9.0.23",
+      "hashPath": "microsoft.extensions.identity.stores.9.0.23.nupkg.sha512"
     },
     "Microsoft.Extensions.Logging/9.0.23": {
       "type": "package",

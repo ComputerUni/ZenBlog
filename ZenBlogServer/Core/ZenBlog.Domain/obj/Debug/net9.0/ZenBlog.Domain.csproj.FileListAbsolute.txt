@@ -11,3 +11,4 @@ C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Core\ZenBlog.Domain\obj\Debug\net9
 C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Core\ZenBlog.Domain\obj\Debug\net9.0\ZenBlog.Domain.pdb
 C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Core\ZenBlog.Domain\obj\Debug\net9.0\ref\ZenBlog.Domain.dll
 C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Core\ZenBlog.Domain\obj\Debug\net9.0\ZenBlog..4AF1CAC1.Up2Date
+C:\Users\BURHAN\Desktop\ZenBlog\ZenBlogServer\Core\ZenBlog.Domain\obj\Debug\net9.0\ZenBlog.Domain.csproj.AssemblyReference.cache
