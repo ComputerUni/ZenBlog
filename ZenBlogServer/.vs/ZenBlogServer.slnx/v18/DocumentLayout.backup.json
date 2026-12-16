@@ -3,16 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\mappings\\categorymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\mappings\\categorymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5AD74D28-BFCF-8614-1B40-3179661383C8}|Presentation\\ZenBlog.API\\ZenBlog.API.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\presentation\\zenblog.api\\endpoints\\categoryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5AD74D28-BFCF-8614-1B40-3179661383C8}|Presentation\\ZenBlog.API\\ZenBlog.API.csproj|solutionrelative:presentation\\zenblog.api\\endpoints\\categoryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\queries\\getcategorybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\queries\\getcategorybyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\extensions\\serviceregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\extensions\\serviceregistrations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\handlers\\removecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\handlers\\removecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\handlers\\updatecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\handlers\\updatecategorycommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\commands\\removecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\commands\\removecategorycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\validators\\updatecategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\validators\\updatecategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\validators\\createcategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\validators\\createcategoryvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -47,42 +63,98 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "CategoryMappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Mappings\\CategoryMappingProfile.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Mappings\\CategoryMappingProfile.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Mappings\\CategoryMappingProfile.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Mappings\\CategoryMappingProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Title": "CategoryEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
+              "RelativeDocumentMoniker": "Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
+              "RelativeToolTip": "Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T17:18:12.944Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "GetCategoryByIdQuery.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Queries\\GetCategoryByIdQuery.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Queries\\GetCategoryByIdQuery.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Queries\\GetCategoryByIdQuery.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Queries\\GetCategoryByIdQuery.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T17:10:25.195Z",
+              "WhenOpened": "2026-12-16T10:30:05.192Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "CategoryEndpoints.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
-              "RelativeDocumentMoniker": "Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
-              "RelativeToolTip": "Presentation\\ZenBlog.API\\Endpoints\\CategoryEndpoints.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAPAAAAAAAAAA==",
+              "Title": "ServiceRegistrations.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Extensions\\ServiceRegistrations.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Extensions\\ServiceRegistrations.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Extensions\\ServiceRegistrations.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Extensions\\ServiceRegistrations.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T17:05:37.901Z",
+              "WhenOpened": "2026-12-16T10:29:53.968Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UpdateCategoryCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\UpdateCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\UpdateCategoryCommandHandler.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\UpdateCategoryCommandHandler.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\UpdateCategoryCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAB2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:28:06.559Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RemoveCategoryCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\RemoveCategoryCommandHandler.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\RemoveCategoryCommandHandler.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\RemoveCategoryCommandHandler.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\RemoveCategoryCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:26:12.71Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RemoveCategoryCommand.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Commands\\RemoveCategoryCommand.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Commands\\RemoveCategoryCommand.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Commands\\RemoveCategoryCommand.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Commands\\RemoveCategoryCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:24:57.525Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CreateCategoryValidator.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Validators\\CreateCategoryValidator.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Validators\\CreateCategoryValidator.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Validators\\CreateCategoryValidator.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Validators\\CreateCategoryValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:23:46.542Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UpdateCategoryValidator.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Validators\\UpdateCategoryValidator.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Validators\\UpdateCategoryValidator.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Validators\\UpdateCategoryValidator.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Validators\\UpdateCategoryValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T10:23:22.502Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

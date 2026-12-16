@@ -10,7 +10,8 @@ public class CategoryMappingProfile : Profile
     public CategoryMappingProfile()
     {
         CreateMap<Category, GetCategoryQueryResult>().ReverseMap();
-        CreateMap<CreateCategoryCommand, Category>().ReverseMap();
+        CreateMap<Category, CreateCategoryCommand>().ReverseMap();
+        CreateMap<Category, UpdateCategoryCommand>().ReverseMap();
         CreateMap<GetCategoryByIdQueryResult, Category>().ReverseMap();
     }
 }
