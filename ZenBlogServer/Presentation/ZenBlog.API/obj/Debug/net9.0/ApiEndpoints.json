@@ -1,5 +1,24 @@
 [
   {
+    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_0",
+    "RelativePath": "api/blogs/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Blogs"
+    ]
+  },
+  {
     "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_0",
     "RelativePath": "api/categories/",
@@ -116,6 +135,31 @@
     ],
     "Tags": [
       "Categories"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.API.Endpoints.UserEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterUserEndpoints\u003Eb__0_0",
+    "RelativePath": "api/users/register",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.Users.Commands.CreateUserCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Users"
     ]
   }
 ]

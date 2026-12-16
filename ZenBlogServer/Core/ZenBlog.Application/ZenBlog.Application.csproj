@@ -17,4 +17,11 @@
     <PackageReference Include="MediatR" Version="15.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Features\Blogs\Commands\" />
+    <Folder Include="Features\Blogs\Validators\" />
+    <Folder Include="Features\Users\Results\" />
+    <Folder Include="Features\Users\Queries\" />
+  </ItemGroup>
+
 </Project>

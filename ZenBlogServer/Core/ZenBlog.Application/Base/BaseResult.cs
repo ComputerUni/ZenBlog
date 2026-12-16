@@ -1,4 +1,5 @@
-﻿using System.Text.Json.Serialization;
+﻿using Microsoft.AspNetCore.Identity;
+using System.Text.Json.Serialization;
 
 namespace ZenBlog.Application.Base;
 
@@ -28,6 +29,18 @@ public class BaseResult<T>
         return new BaseResult<T>
         {
             Errors = [new Error { ErrorMessage = errorMessage }]
+        };
+    }
+
+    public static BaseResult<T> Fail(IEnumerable<IdentityError> errors)
+    {
+        return new BaseResult<T>
+        {
+            Errors = errors.Select(x => new Error
+            {
+                PropertyName = x.Code,
+                ErrorMessage = x.Description
+            })
         };
     }
 
