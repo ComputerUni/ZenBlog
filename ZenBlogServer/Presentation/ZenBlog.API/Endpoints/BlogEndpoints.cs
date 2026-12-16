@@ -1,4 +1,5 @@
 ﻿using MediatR;
+using ZenBlog.Application.Features.Blogs.Commands;
 using ZenBlog.Application.Features.Blogs.Queries;
 
 namespace ZenBlog.API.Endpoints
@@ -11,6 +12,31 @@ namespace ZenBlog.API.Endpoints
             blogs.MapGet(string.Empty, async (IMediator _mediator) =>
             {
                 var response = await _mediator.Send(new GetBlogsQuery());
+                return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+            });
+            blogs.MapPost(string.Empty, async (CreateBlogCommand command, IMediator _mediator) =>
+            {
+                var response = await _mediator.Send(command);
+                return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+            });
+            blogs.MapGet("{id}", async (Guid id, IMediator _mediator) =>
+            {
+                var response = await _mediator.Send(new GetBlogByIdQuery(id));
+                return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+            });
+            blogs.MapPut(string.Empty, async (UpdateBlogCommand command, IMediator _mediator) =>
+            {
+                var response = await _mediator.Send(command);
+                return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+            });
+            blogs.MapDelete("{id}", async (Guid id, IMediator _mediator) =>
+            {
+                var response = await _mediator.Send(new RemoveBlogCommand(id));
+                return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+            });
+            blogs.MapGet("byCategoryId/{categoryId}", async (Guid categoryId, IMediator _mediator) =>
+            {
+                var response = await _mediator.Send(new GetBlogsByCategoryIdQuery(categoryId));
                 return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
             });
         }
