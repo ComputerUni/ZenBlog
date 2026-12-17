@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZenBlog.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c127daa43afeb3850c833b1fe299467876e7d168")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bdc5c76ab93d27101e9e5551eda614496e1c6137")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZenBlog.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZenBlog.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

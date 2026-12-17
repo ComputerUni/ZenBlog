@@ -1,6 +1,6 @@
 [
   {
-    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Blogs.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_0",
     "RelativePath": "api/blogs/",
     "HttpMethod": "GET",
@@ -19,7 +19,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Blogs.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_1",
     "RelativePath": "api/blogs/",
     "HttpMethod": "POST",
@@ -44,7 +44,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Blogs.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_3",
     "RelativePath": "api/blogs/",
     "HttpMethod": "PUT",
@@ -69,7 +69,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Blogs.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_2",
     "RelativePath": "api/blogs/{id}",
     "HttpMethod": "GET",
@@ -94,7 +94,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Blogs.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_4",
     "RelativePath": "api/blogs/{id}",
     "HttpMethod": "DELETE",
@@ -119,7 +119,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Blogs.Endpoints.BlogEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterBlogEndpoints\u003Eb__0_5",
     "RelativePath": "api/blogs/byCategoryId/{categoryId}",
     "HttpMethod": "GET",
@@ -144,7 +144,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Categories.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_0",
     "RelativePath": "api/categories/",
     "HttpMethod": "GET",
@@ -163,7 +163,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Categories.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_1",
     "RelativePath": "api/categories/",
     "HttpMethod": "POST",
@@ -188,7 +188,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Categories.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_3",
     "RelativePath": "api/categories/",
     "HttpMethod": "PUT",
@@ -213,7 +213,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Categories.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_2",
     "RelativePath": "api/categories/{id}",
     "HttpMethod": "GET",
@@ -238,7 +238,7 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Categories.Endpoints.CategoryEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterCategoryEndpoints\u003Eb__0_4",
     "RelativePath": "api/categories/{id}",
     "HttpMethod": "DELETE",
@@ -263,7 +263,101 @@
     ]
   },
   {
-    "ContainingType": "ZenBlog.API.Endpoints.UserEndpoints\u002B\u003C\u003Ec",
+    "ContainingType": "ZenBlog.Application.Features.Comments.Endpoints.CommentEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCommentEndpoints\u003Eb__0_0",
+    "RelativePath": "api/comments/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Comments"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.Comments.Endpoints.CommentEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCommentEndpoints\u003Eb__0_1",
+    "RelativePath": "api/comments/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.Comments.Commands.CreateCommentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Comments"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.Comments.Endpoints.CommentEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCommentEndpoints\u003Eb__0_3",
+    "RelativePath": "api/comments/",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.Comments.Commands.UpdateCommentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Comments"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.Comments.Endpoints.CommentEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterCommentEndpoints\u003Eb__0_2",
+    "RelativePath": "api/comments/{id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "Comments"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.Users.Endpoints.UserEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterUserEndpoints\u003Eb__0_0",
     "RelativePath": "api/users/register",
     "HttpMethod": "POST",

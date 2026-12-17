@@ -2248,7 +2248,10 @@
         },
         "runtime": {
           "bin/placeholder/ZenBlog.Application.dll": {}
-        }
+        },
+        "frameworkReferences": [
+          "Microsoft.AspNetCore.App"
+        ]
       },
       "ZenBlog.Domain/1.0.0": {
         "type": "project",
