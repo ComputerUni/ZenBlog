@@ -3,32 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\endpoints\\subcommentendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\endpoints\\subcommentendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\endpoints\\contactinfoendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\endpoints\\contactinfoendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\handlers\\removesubcommentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\handlers\\removesubcommentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\endpoints\\categoryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\endpoints\\categoryendpoints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\commands\\removesubcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\commands\\removesubcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\handlers\\getcontactinfobyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\handlers\\getcontactinfobyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\handlers\\updatesubcommentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\handlers\\updatesubcommentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\handlers\\getcategorybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\handlers\\getcategorybyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\mappings\\subcommentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\mappings\\subcommentmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\queries\\getcontactinfobyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\queries\\getcontactinfobyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\commands\\updatesubcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\commands\\updatesubcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\result\\getcontactinfobyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\result\\getcontactinfobyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\subcomments\\commands\\createsubcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\subcomments\\commands\\createsubcommentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\categories\\result\\getcategorybyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\categories\\result\\getcategorybyidqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\result\\getcontactinfosqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\result\\getcontactinfosqueryresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\mappings\\contactinfomappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\mappings\\contactinfomappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\handlers\\getcontactinfosqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\handlers\\getcontactinfosqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.application\\features\\contactinfos\\queries\\getcontactinfosquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FCC37E3-82AF-2897-9AC0-479BFB22543D}|Core\\ZenBlog.Application\\ZenBlog.Application.csproj|solutionrelative:core\\zenblog.application\\features\\contactinfos\\queries\\getcontactinfosquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{08A833F0-6DD9-43FC-1C2B-6E3D93C86EA6}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|c:\\users\\burhan\\desktop\\zenblog\\zenblogserver\\core\\zenblog.domain\\entities\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{08A833F0-6DD9-43FC-1C2B-6E3D93C86EA6}|Core\\ZenBlog.Domain\\ZenBlog.Domain.csproj|solutionrelative:core\\zenblog.domain\\entities\\contactinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +58,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 629,
-          "SelectedChildIndex": 7,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -62,99 +82,175 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RemoveSubCommentCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\RemoveSubCommentCommandHandler.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\RemoveSubCommentCommandHandler.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\RemoveSubCommentCommandHandler.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\RemoveSubCommentCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:28:16.421Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "RemoveSubCommentCommand.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\RemoveSubCommentCommand.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\RemoveSubCommentCommand.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\RemoveSubCommentCommand.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\RemoveSubCommentCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAtAAAAAAAAAA==",
+              "Title": "GetContactInfoByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfoByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfoByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfoByIdQueryHandler.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfoByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:27:20.154Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "SubCommentEndpoints.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Endpoints\\SubCommentEndpoints.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Endpoints\\SubCommentEndpoints.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Endpoints\\SubCommentEndpoints.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Endpoints\\SubCommentEndpoints.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:24:31.626Z",
+              "WhenOpened": "2026-12-18T13:55:42.097Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "SubCommentMappingProfile.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Mappings\\SubCommentMappingProfile.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Mappings\\SubCommentMappingProfile.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Mappings\\SubCommentMappingProfile.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Mappings\\SubCommentMappingProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Title": "GetContactInfoByIdQuery.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfoByIdQuery.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfoByIdQuery.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfoByIdQuery.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfoByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:24:16.491Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "UpdateSubCommentCommandHandler.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\UpdateSubCommentCommandHandler.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\UpdateSubCommentCommandHandler.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\UpdateSubCommentCommandHandler.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Handlers\\UpdateSubCommentCommandHandler.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:20:23.489Z",
+              "WhenOpened": "2026-12-18T13:54:33.824Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CreateSubCommentCommand.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\CreateSubCommentCommand.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\CreateSubCommentCommand.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\CreateSubCommentCommand.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\CreateSubCommentCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Title": "GetCategoryByIdQueryResult.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Result\\GetCategoryByIdQueryResult.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Result\\GetCategoryByIdQueryResult.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Result\\GetCategoryByIdQueryResult.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Result\\GetCategoryByIdQueryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:17:10.263Z",
+              "WhenOpened": "2026-12-18T13:54:14.936Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "UpdateSubCommentCommand.cs",
-              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\UpdateSubCommentCommand.cs",
-              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\UpdateSubCommentCommand.cs",
-              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\UpdateSubCommentCommand.cs",
-              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\SubComments\\Commands\\UpdateSubCommentCommand.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Title": "GetContactInfoByIdQueryResult.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfoByIdQueryResult.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfoByIdQueryResult.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfoByIdQueryResult.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfoByIdQueryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T13:16:55.772Z",
+              "WhenOpened": "2026-12-18T13:53:22.31Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactInfoEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Endpoints\\ContactInfoEndpoints.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Endpoints\\ContactInfoEndpoints.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Endpoints\\ContactInfoEndpoints.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Endpoints\\ContactInfoEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:44:46.714Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContactInfoMappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Mappings\\ContactInfoMappingProfile.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Mappings\\ContactInfoMappingProfile.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Mappings\\ContactInfoMappingProfile.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Mappings\\ContactInfoMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:43:35.357Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GetContactInfosQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfosQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfosQueryHandler.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfosQueryHandler.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Handlers\\GetContactInfosQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:38:09.651Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetContactInfosQuery.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfosQuery.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfosQuery.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfosQuery.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Queries\\GetContactInfosQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:37:12.858Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContactInfo.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Domain\\Entities\\ContactInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:36:35.266Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetContactInfosQueryResult.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfosQueryResult.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfosQueryResult.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfosQueryResult.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\ContactInfos\\Result\\GetContactInfosQueryResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:36:12.417Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 629,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryEndpoints.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Endpoints\\CategoryEndpoints.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Endpoints\\CategoryEndpoints.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Endpoints\\CategoryEndpoints.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Endpoints\\CategoryEndpoints.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:46:22.058Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetCategoryByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\GetCategoryByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\GetCategoryByIdQueryHandler.cs",
+              "ToolTip": "C:\\Users\\BURHAN\\Desktop\\ZenBlog\\ZenBlogServer\\Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\GetCategoryByIdQueryHandler.cs",
+              "RelativeToolTip": "Core\\ZenBlog.Application\\Features\\Categories\\Handlers\\GetCategoryByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T13:56:37.034Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }
