@@ -30,5 +30,17 @@ public static class SubCommentEndpoints
             var response = await _mediator.Send(new GetSubCommentByIdQuery(id));
             return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
         });
+
+        subComments.MapPut(string.Empty, async (UpdateSubCommentCommand command, IMediator _mediator) =>
+        {
+            var response = await _mediator.Send(command);
+            return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+        });
+
+        subComments.MapDelete("{id}", async (Guid id, IMediator _mediator) =>
+        {
+            var response = await _mediator.Send(new RemoveSubCommentCommand(id));
+            return response.IsSuccess ? Results.Ok(response) : Results.BadRequest(response);
+        });
     }
 }
