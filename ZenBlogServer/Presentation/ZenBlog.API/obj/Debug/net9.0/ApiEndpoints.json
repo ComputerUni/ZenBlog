@@ -382,6 +382,125 @@
     ]
   },
   {
+    "ContainingType": "ZenBlog.Application.Features.ContactInfos.Endpoints.ContactInfoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterContactInfoEndpoints\u003Eb__0_0",
+    "RelativePath": "api/contactInfos/",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "ContactInfos"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.ContactInfos.Endpoints.ContactInfoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterContactInfoEndpoints\u003Eb__0_2",
+    "RelativePath": "api/contactInfos/",
+    "HttpMethod": "POST",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.ContactInfos.Commands.CreateContactInfoCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "ContactInfos"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.ContactInfos.Endpoints.ContactInfoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterContactInfoEndpoints\u003Eb__0_3",
+    "RelativePath": "api/contactInfos/",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.ContactInfos.Commands.UpdateContactInfoCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "ContactInfos"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.ContactInfos.Endpoints.ContactInfoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterContactInfoEndpoints\u003Eb__0_1",
+    "RelativePath": "api/contactInfos/{id}",
+    "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "ContactInfos"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.ContactInfos.Endpoints.ContactInfoEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterContactInfoEndpoints\u003Eb__0_4",
+    "RelativePath": "api/contactInfos/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "ContactInfos"
+    ]
+  },
+  {
     "ContainingType": "ZenBlog.Application.Features.SubComments.Endpoints.SubCommentEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterSubCommentEndpoints\u003Eb__0_0",
     "RelativePath": "api/subComments/",
@@ -427,9 +546,59 @@
   },
   {
     "ContainingType": "ZenBlog.Application.Features.SubComments.Endpoints.SubCommentEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterSubCommentEndpoints\u003Eb__0_3",
+    "RelativePath": "api/subComments/",
+    "HttpMethod": "PUT",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "command",
+        "Type": "ZenBlog.Application.Features.SubComments.Commands.UpdateSubCommentCommand",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "SubComments"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.SubComments.Endpoints.SubCommentEndpoints\u002B\u003C\u003Ec",
     "Method": "\u003CRegisterSubCommentEndpoints\u003Eb__0_2",
     "RelativePath": "api/subComments/{id}",
     "HttpMethod": "GET",
+    "IsController": false,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ],
+    "Tags": [
+      "SubComments"
+    ]
+  },
+  {
+    "ContainingType": "ZenBlog.Application.Features.SubComments.Endpoints.SubCommentEndpoints\u002B\u003C\u003Ec",
+    "Method": "\u003CRegisterSubCommentEndpoints\u003Eb__0_4",
+    "RelativePath": "api/subComments/{id}",
+    "HttpMethod": "DELETE",
     "IsController": false,
     "Order": 0,
     "Parameters": [
