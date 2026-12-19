@@ -12,5 +12,6 @@ public class MessageMappingProfile : Profile
         CreateMap<CreateMessageCommand, Message>().ReverseMap();
         CreateMap<UpdateMessageCommand, Message>().ReverseMap();
         CreateMap<Message, GetMessagesQueryResult>().ReverseMap();
+        CreateMap<Message, GetMessageByIdQueryResult>().ReverseMap();
     }
 }
